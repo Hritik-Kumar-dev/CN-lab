@@ -24,7 +24,7 @@ int main() {
     temp5 = 0; // Frame number for NACK
 
     // Generate a random number of frames for the simulation (e.g., between 5 and 15)
-    noframes = (rand() % 11) + 5; 
+    noframes = 10; 
     cout << "\n Number of frames is " << noframes << endl;
 
     moreframes = noframes;
